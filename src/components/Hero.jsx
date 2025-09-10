@@ -1,24 +1,32 @@
-import React from 'react'
+import shoeImage from '../assets/imgs/shoe_image.png'
+import brandIcon1 from '../assets/imgs/amazon.png'
 
 const Hero = () => {
   return (
     <>
-    <main>
-        <div className='hero-content flex'>
+    <main className='flex max-w-1280px m-0x-20 '>
+        <div className='hero-content '>
           <h1>YOUR FEET DESERVE THE BEST</h1>
           <p>YOUR FEET DESERVE THE BEST AND WE’RE HERE TO HELP YOU WITH OUR 
             SHOES.YOUR FEET DESERVE THE BEST AND WE’RE HERE TO HELP YOU WITH OUR 
             SHOES.</p>
 
-            <div className='hero-btn'>
-                <button>SHOP NOW</button>
-                <button>SHOP NOW</button>
+            <div className='hero-btn flex'>
+                <button className='bg-red-600 text-white'>Shop Now</button>
+                <button className='bg-gray-400 text-white'>Category</button>
+            </div>
+
+            <div>
+                <p>Also availavble on </p>
+                <div className='brands-icons'>
+                    <img src={brandIcon1} alt="" />
+                </div>
             </div>
         </div>
         
         
         <div className='hero-image'>
-
+         <img src={shoeImage} alt="" />
         </div>
     </main>
     </>
