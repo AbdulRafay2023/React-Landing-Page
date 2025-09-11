@@ -3,9 +3,9 @@ import brandLogo from "../assets/imgs/brand_logo.png";
 const Navbar = () => {
   return (
     <div>
-      <nav className="flex justify-between m-0x-20 items-center">
-        <div className="flex items-center">
-          <img src={brandLogo} alt="Brand Logo" />
+      <nav className="flex justify-between items-center max-w-1280px h-[72px] ">
+        <div >
+          <img className="flex items-center" src={brandLogo} alt="Brand Logo" />
         </div>
 
         <ul className="flex gap-4 ">
@@ -22,8 +22,8 @@ const Navbar = () => {
             <a href="#">Contact</a>
           </li>
         </ul>
+          <button className="px-56px py-6px h-32px bg-red-600 text-white font-medium">Login</button>
 
-        <button className="font-500 bg-red-600 text-white px-24px">Login</button>
       </nav>
     </div>
   );
